@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "instagram": {
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,get-actor-run,get-dataset-items,laptime/instagram-profile-scraper,laptime/instagram-reels-scraper,laptime/instagram-hashtag-scraper,laptime/instagram-comments-scraper,laptime/instagram-reels-transcript-scraper"
+    }
+  }
+}

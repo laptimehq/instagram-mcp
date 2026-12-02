@@ -1,0 +1,24 @@
+{
+  "name": "instagram",
+  "version": "1.0.0",
+  "description": "Instagram MCP server and API for Claude, ChatGPT, Cursor and VS Code: profiles and followers, reels with exact views, hashtags, every comment and reel transcripts. No Instagram login.",
+  "author": {
+    "name": "Laptime",
+    "url": "https://github.com/laptimehq"
+  },
+  "homepage": "https://github.com/laptimehq/instagram-mcp",
+  "repository": "https://github.com/laptimehq/instagram-mcp",
+  "license": "MIT",
+  "keywords": [
+    "Instagram",
+    "mcp",
+    "apify",
+    "instagram",
+    "instagram-api",
+    "instagram-scraper",
+    "instagram-reels",
+    "influencer-marketing",
+    "social-media"
+  ],
+  "privacyPolicyUrl": "https://docs.apify.com/legal/privacy-policy"
+}

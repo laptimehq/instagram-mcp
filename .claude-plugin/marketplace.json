@@ -1,0 +1,35 @@
+{
+  "name": "instagram-mcp",
+  "owner": {
+    "name": "Laptime",
+    "url": "https://github.com/laptimehq"
+  },
+  "metadata": {
+    "description": "Instagram MCP tools and skill for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "instagram",
+      "source": "./",
+      "description": "Instagram MCP server and API for Claude, ChatGPT, Cursor and VS Code: profiles and followers, reels with exact views, hashtags, every comment and reel transcripts. No Instagram login.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Laptime"
+      },
+      "homepage": "https://github.com/laptimehq/instagram-mcp",
+      "license": "MIT",
+      "keywords": [
+        "Instagram",
+        "mcp",
+        "apify",
+        "instagram",
+        "instagram-api",
+        "instagram-scraper",
+        "instagram-reels",
+        "influencer-marketing",
+        "social-media"
+      ],
+      "category": "data"
+    }
+  ]
+}

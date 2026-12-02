@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.laptimehq/instagram-mcp",
+  "title": "Instagram MCP",
+  "description": "Instagram profiles, reels with exact views, hashtags, comments and reel transcripts for AI agents.",
+  "repository": {
+    "url": "https://github.com/laptimehq/instagram-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,get-actor-run,get-dataset-items,laptime/instagram-profile-scraper,laptime/instagram-reels-scraper,laptime/instagram-hashtag-scraper,laptime/instagram-comments-scraper,laptime/instagram-reels-transcript-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional when your client supports Apify OAuth sign-in. Otherwise 'Bearer <APIFY_TOKEN>'.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
