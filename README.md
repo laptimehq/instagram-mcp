@@ -22,6 +22,8 @@
 
 Instagram MCP connects your AI assistant to public Instagram data. Ask a question: your assistant looks up profiles and follower counts, pulls a creator's reels with exact views, finds reels under a hashtag, reads every comment on a post and turns reels into text. Results come back as structured rows it can sort, filter, compare and summarise.
 
+![Claude Code compares the latest reels of @nasa and @natgeo through Instagram MCP and answers with a table](assets/demo.gif)
+
 ## Set up with your AI agent
 
 Paste this repository's URL into Claude Code, Codex, Cursor or another agent and ask it to set up Instagram MCP. The steps below are written so your agent can follow them.
